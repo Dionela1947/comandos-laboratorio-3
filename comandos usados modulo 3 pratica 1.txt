@@ -1,0 +1,27 @@
+-sudo vi /etc/default/grub
+
+	i
+	[GRUB_TIMEOUT=5]
+Cambio:	[GRUB_TIMEOUT=20]
+	esc
+	:wq
+
+-sudo grub2-mkconfig -o /boot/grub2/grub.cfg
+
+-sudo reboot
+
+*En la config de grub*
+
+	-rd.break
+	Ctrl + X
+
+-mount -o remount,rw /sysroot
+
+-chroot /sysroot
+
+-passwd
+[cambia la clave]
+
+-touch /.autorelabel
+
+-exit [x2]

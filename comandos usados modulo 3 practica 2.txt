@@ -1,0 +1,37 @@
+nano backup.sh
+	[nano]
+	#!/bin/bash
+	fecha=$(date +"%d-%m-%Y-%H:%M")
+	ruta="/home/$USER"
+	tar -czvf backup-$fecha.tar.gz $ruta
+	echo "Backup realizado:
+	backup-$fecha.tar.gz"
+	
+Ctrl+o
+[enter]
+ctrl+x
+
+chmod +x backup.sh
+./backup.sh
+
+//
+
+sudo dnf install net-tools -y
+
+nano red.sh
+	[nano]
+	#!/bin/bash
+	echo "Ingrese el nombre del archivo:"
+	read nombre
+	ifconfig > /home/$USER/Escritorio/$nombre.txt
+	echo "Archivo en el escritorio"
+ctrl+o
+[enter]
+ctrl+x
+
+chmod +x red.sh
+./red.sh
+nombre
+cd ~/Escritorio
+ls
+cat nombre.txt
